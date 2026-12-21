@@ -1,5 +1,7 @@
 # Ctrlith
 
+**English** | [日本語](README.ja.md)
+
 ![C++20](https://img.shields.io/badge/C%2B%2B-20-00599C?logo=cplusplus)
 ![Status](https://img.shields.io/badge/status-early%20development-orange)
 
