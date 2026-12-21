@@ -26,17 +26,16 @@ Ctrlith aims to provide reusable robotics algorithms through a consistent, moder
 | Module | Scope |
 | --- | --- |
 | `control` | PID, feedforward, LQR, MPC |
-| `kinematics` | Differential drive, omni-wheel, mecanum, swerve |
+| `kinematics` | Differential drive, omni-wheel, mecanum |
 | `trajectory` | Trapezoidal and S-curve profiles, interpolation |
 | `estimation` | Odometry, Kalman filters, EKF |
 | `filter` | Low-pass, high-pass, moving average filters |
 | `geometry` | Poses, coordinate transformations, rotations |
-| `dynamics` | State-space models and robot dynamics |
-| `simulation` | Numerical integration and system simulation |
+| `dynamics` | State-space models, kinematics |
 
 ## Proposed API
 
-The following example illustrates the intended API. It is not yet available for compilation.
+Here is an example of how to use the proposed API.
 
 ```cpp
 #include <ctrlith/control/pid.hpp>
@@ -56,12 +55,9 @@ float control_step(float target, float measurement, float dt_seconds)
 
 ## Target platforms
 
-- Desktop: Linux and Windows
 - Embedded: STM32 and ESP32 with compatible C++20 toolchains
 
-Platform support is a development goal, not a verified compatibility guarantee.
-
-## Roadmap
+## Roadmap (tentative)
 
 - [ ] Establish the CMake build system, test infrastructure, and CI.
 - [ ] Implement PID control, output limits, and anti-windup.
@@ -74,18 +70,12 @@ Platform support is a development goal, not a verified compatibility guarantee.
 
 ## Getting started
 
-The library is not yet ready for installation. To follow development, clone the repository:
-
 ```sh
 git clone https://github.com/Maca-nuts/ctrlith.git
 cd ctrlith
 ```
 
 Build and usage instructions will be added as the first implementation becomes available.
-
-## Contributing
-
-Ideas, bug reports, and discussions about algorithm design are welcome. For substantial changes, please open an issue before submitting a pull request.
 
 ## License
 
