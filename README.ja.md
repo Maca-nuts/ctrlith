@@ -26,17 +26,16 @@ Ctrlithは、一貫したモダンC++のインターフェースを通じて再�
 | モジュール | 内容 |
 | --- | --- |
 | `control` | PID制御、フィードフォワード、LQR、MPC |
-| `kinematics` | 差動二輪、オムニホイール、メカナムホイール、スワーブドライブ |
+| `kinematics` | 差動二輪、オムニホイール、メカナムホイール|
 | `trajectory` | 台形速度プロファイル、S字加減速、補間 |
 | `estimation` | オドメトリ、カルマンフィルタ、EKF |
 | `filter` | ローパスフィルタ、ハイパスフィルタ、移動平均フィルタ |
 | `geometry` | 位置・姿勢、座標変換、回転 |
-| `dynamics` | 状態空間モデル、ロボットの動力学 |
-| `simulation` | 数値積分、システムシミュレーション |
+| `dynamics` | 状態空間モデル、運動学 |
 
 ## APIの構想
 
-以下は想定しているAPIの使用例です。現時点ではまだコンパイルできません。
+APIの使用例です。
 
 ```cpp
 #include <ctrlith/control/pid.hpp>
@@ -56,12 +55,10 @@ float control_step(float target, float measurement, float dt_seconds)
 
 ## 対応予定のプラットフォーム
 
-- デスクトップ：Linux、Windows
 - 組み込み：C++20対応ツールチェーンを使用するSTM32、ESP32
 
-これらは開発目標であり、現時点で動作確認済みであることを保証するものではありません。
 
-## 開発ロードマップ
+## 開発ロードマップ(多分)
 
 - [ ] CMakeビルドシステム、テスト基盤、CIの整備
 - [ ] PID制御、出力制限、アンチワインドアップの実装
@@ -74,18 +71,12 @@ float control_step(float target, float measurement, float dt_seconds)
 
 ## はじめに
 
-ライブラリはまだインストール可能な段階ではありません。開発状況を確認するには、以下のコマンドでリポジトリをクローンしてください。
-
 ```sh
 git clone https://github.com/Maca-nuts/ctrlith.git
 cd ctrlith
 ```
 
 最初の実装が利用可能になり次第、ビルド方法と使用方法を追加します。
-
-## コントリビューション
-
-アイデア、バグ報告、アルゴリズム設計に関する議論を歓迎します。大きな変更を提案する場合は、Pull Requestを送信する前にIssueを作成してください。
 
 ## ライセンス
 
